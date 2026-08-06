@@ -1,0 +1,5 @@
+# 저장소는 텍스트를 LF로 정규화 (크로스플랫폼 일관성)
+* text=auto eol=lf
+
+# 셸 스크립트는 반드시 LF — CRLF면 Linux/Mac에서 heredoc·shebang이 깨진다
+*.sh text eol=lf
