@@ -3,3 +3,8 @@
 
 # 셸 스크립트는 반드시 LF — CRLF면 Linux/Mac에서 heredoc·shebang이 깨진다
 *.sh text eol=lf
+
+# 바이너리 미디어는 정규화/텍스트 디프 대상에서 제외
+*.gif binary
+*.png binary
+*.mp4 binary
